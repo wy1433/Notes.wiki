@@ -69,7 +69,7 @@
 * grant
   * [ ] 13.7.1.4 GRANT Statement
 * handler
-  * [ ] 13.2.4 HANDLER Statement
+  * 13.2.4 HANDLER Statement
 * help
   * [ ] 13.8.3 HELP Statement
 * insert
@@ -82,7 +82,7 @@
   * [x] 13.2.6 LOAD DATA Statement
   * 13.2.7 LOAD XML Statement
 * lock
-  * [ ] 13.3.5 LOCK TABLES and UNLOCK TABLES Statements
+  * 13.3.5 LOCK TABLES and UNLOCK TABLES Statements
 * optimize
   * 13.7.2.4 OPTIMIZE TABLE Statement
 * keycache
@@ -95,7 +95,7 @@
 * purge
   * 13.4.1.1 PURGE BINARY LOGS Statement
 * release
-  * [ ] 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
+  * 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
 * rename
   * [ ] 13.1.32 RENAME TABLE Statement
   * [ ] 13.7.1.5 RENAME USER Statement
@@ -113,13 +113,12 @@
   * [ ] 13.7.1.6 REVOKE Statement
 * rollback
   * [x] 13.3.1 START TRANSACTION, COMMIT, and ROLLBACK Statements
-  * [ ] 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
+  * 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
 * savepoint
-  * [x] 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
+  * 13.3.4 SAVEPOINT, ROLLBACK TO SAVEPOINT, and RELEASE SAVEPOINT Statements
 * select
   * [x] 13.2.9 SELECT Statement
   * [x] 13.2.10 Subqueries
-  * 13.4.2.2 MASTER_POS_WAIT() Statement
 * set
   * 13.3.6 SET TRANSACTION Statement
   * 13.4.1.3 SET sql_log_bin Statement
@@ -142,10 +141,10 @@
 * uninstall
   * 13.7.3.4 UNINSTALL PLUGIN Statement
 * unlock
-  * [ ] 13.3.5 LOCK TABLES and UNLOCK TABLES Statements
+  * 13.3.5 LOCK TABLES and UNLOCK TABLES Statements
 * update
   * [x] 13.2.11 UPDATE Statement
 * use
   * [x] 13.8.4 USE Statement
 * xa
-  * [ ] 13.3.7 XA Transactions
+  * 13.3.7 XA Transactions
