@@ -1,3 +1,3 @@
 Welcome to the Notes wiki!
 
-[MySQL-Parser](MySQL-Parser.md)
+[MySQL-Parser](./MySQL-Parser)
