@@ -148,7 +148,3 @@
   * [x] 13.8.4 USE Statement
 * xa
   * 13.3.7 XA Transactions
-## H2
-abc
-asldfj
-### H3
